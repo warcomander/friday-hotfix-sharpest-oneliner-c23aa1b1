@@ -3,7 +3,9 @@
 
 The program holds a single carefully worded commit subject, checks that it
 meets the entry rules, and writes it byte-for-byte to ``entry.txt`` inside
-the chosen output directory. It uses only the Python standard library.
+the chosen output directory. It uses only the Python standard library. The
+output file carries the line alone, with no trailing newline, so the bytes
+on disk are exactly the commit subject itself.
 """
 
 import os
